@@ -52,6 +52,5 @@ class CarAdmin(admin.ModelAdmin):
 
 ![alt text](<Screenshot 2026-11-30 204853.png>)
 
-
 ## RESULT
 Thus the program for creating car inventory database database using ORM hass been executed successfully
